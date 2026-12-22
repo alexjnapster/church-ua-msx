@@ -1,0 +1,6 @@
+{
+  "name": "Church UA Екран",
+  "version": "1.0.0",
+  "parameter": "content:https://churches.tools/msx/content.json",
+  "welcome": "none"
+}
