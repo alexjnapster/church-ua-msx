@@ -2,5 +2,9 @@
   "name": "Church UA Екран",
   "version": "1.0.0",
   "parameter": "content:https://churches.tools/msx/content.json",
-  "welcome": "none"
+  "welcome": "none",
+  "launcher": {
+    "image": "https://churches.tools/icons/icon-512.png",
+    "color": "msx-black-soft"
+  }
 }
